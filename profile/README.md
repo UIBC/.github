@@ -3,6 +3,8 @@
   <em>Can a machine check what an agent left behind, from bytes alone — and say so when it cannot?</em>
 </p>
 
+<p align="center"><a href="https://uibc.github.io/">Site · definitions, terminology, disambiguation</a></p>
+
 <p align="center">
   <a href="https://github.com/UIBC/vectors/actions/workflows/ci.yml"><img src="https://github.com/UIBC/vectors/actions/workflows/ci.yml/badge.svg?branch=main" alt="vectors gate"></a>
 </p>
