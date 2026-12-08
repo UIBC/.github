@@ -91,8 +91,8 @@
         {
           "path": "tools/verify-js/verify.mjs",
           "url": "https://raw.githubusercontent.com/zhaoxinghua09-cell/uibc-core/main/tools/verify-js/verify.mjs",
-          "sha256": "0428f57e9b58759acb1b3027cd40843ee4d3d5d5352a2ecd4f77ffc8ce086887",
-          "bytes": 58364
+          "sha256": "df54a43ee45d6076972cdb9304444f5742c87cba932b2da93be7024f426dec39",
+          "bytes": 62588
         }
       ],
       "why_it_matters": "Public documents described this as missing on 2026-11-24 while the code had been in CI since 2026-11-18. An under-claim is as damaging as an overclaim when a reader relies on it."
