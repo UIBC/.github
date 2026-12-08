@@ -4,6 +4,13 @@ This describes how decisions are actually made here today, not how they would
 be made in an organisation that does not exist yet. Where the honest answer is
 "one person decides", it says so.
 
+## Where the written rules live
+
+`WORKGROUPS.md` lists the eight working groups this project intends to stand up and
+records, in one table, that all of them currently have zero members. `PROPOSALS.md`
+carries the proposal template, the separation-of-duties matrix and the limits on what
+automation may decide. Both describe a state that does not exist yet, and say so.
+
 ## Who decides
 
 UIBC currently has a single maintainer (`@zhaoxinghua09-cell`). There is no

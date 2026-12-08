@@ -16,7 +16,7 @@
       "witness": [
         {
           "path": "tools/run_vectors.py",
-          "url": "https://raw.githubusercontent.com/UIBC/vectors/main/tools/run_vectors.py",
+          "url": "https://raw.githubusercontent.com/UIBC/vectors/84f37fad528f77b2174c7663901a16a0e3ee3f47/tools/run_vectors.py",
           "sha256": "c8a32e4dac636d6efb44d4d54d19cba6bb5157503a5f0357d7540c1732083899",
           "bytes": 3874
         }
@@ -32,7 +32,7 @@
       "witness": [
         {
           "path": "tools/run_adversarial.py",
-          "url": "https://raw.githubusercontent.com/UIBC/vectors/main/tools/run_adversarial.py",
+          "url": "https://raw.githubusercontent.com/UIBC/vectors/84f37fad528f77b2174c7663901a16a0e3ee3f47/tools/run_adversarial.py",
           "sha256": "ab6d6c4fb0bdee7d65609bef28a2dfa46b032d3cde3c700f3552dcebb66bff8b",
           "bytes": 8234
         }
@@ -48,7 +48,7 @@
       "witness": [
         {
           "path": "FIXTURES.sha256",
-          "url": "https://raw.githubusercontent.com/UIBC/vectors/main/FIXTURES.sha256",
+          "url": "https://raw.githubusercontent.com/UIBC/vectors/84f37fad528f77b2174c7663901a16a0e3ee3f47/FIXTURES.sha256",
           "sha256": "bb7709e3ae9b6e574ca1ee9c88c863c3954de617d905933587763bd84969afaa",
           "bytes": 4565
         }
@@ -63,13 +63,13 @@
       "witness": [
         {
           "path": "registry/index.json",
-          "url": "https://raw.githubusercontent.com/UIBC/.github/main/registry/index.json",
+          "url": "https://raw.githubusercontent.com/UIBC/.github/0b99f1453a194203708513b495a984a4ff7f1d99/registry/index.json",
           "sha256": "d27fdd937be92f953dc7610a719ea442afc4042398d87ce241b9df7f49bf11de",
           "bytes": 709
         },
         {
           "path": "registry/check_registry.py",
-          "url": "https://raw.githubusercontent.com/UIBC/.github/main/registry/check_registry.py",
+          "url": "https://raw.githubusercontent.com/UIBC/.github/0b99f1453a194203708513b495a984a4ff7f1d99/registry/check_registry.py",
           "sha256": "7d570a501d79dd00802b07b0eb2519d1e666f172ad23c87398410a7277c128b1",
           "bytes": 6888
         }
@@ -84,15 +84,15 @@
       "witness": [
         {
           "path": "docs/SECOND-IMPLEMENTATION.md",
-          "url": "https://raw.githubusercontent.com/zhaoxinghua09-cell/uibc-core/main/docs/SECOND-IMPLEMENTATION.md",
+          "url": "https://raw.githubusercontent.com/zhaoxinghua09-cell/uibc-core/f1ab9d07fc5651ab8abd31155402620234cc5e92/docs/SECOND-IMPLEMENTATION.md",
           "sha256": "e93303b999d3ea70d0897492ba8e0a7bca6de5c49e916b897a2789b7d480d967",
           "bytes": 6543
         },
         {
           "path": "tools/verify-js/verify.mjs",
-          "url": "https://raw.githubusercontent.com/zhaoxinghua09-cell/uibc-core/main/tools/verify-js/verify.mjs",
-          "sha256": "0428f57e9b58759acb1b3027cd40843ee4d3d5d5352a2ecd4f77ffc8ce086887",
-          "bytes": 58364
+          "url": "https://raw.githubusercontent.com/zhaoxinghua09-cell/uibc-core/f1ab9d07fc5651ab8abd31155402620234cc5e92/tools/verify-js/verify.mjs",
+          "sha256": "df54a43ee45d6076972cdb9304444f5742c87cba932b2da93be7024f426dec39",
+          "bytes": 62588
         }
       ],
       "why_it_matters": "Public documents described this as missing on 2026-11-24 while the code had been in CI since 2026-11-18. An under-claim is as damaging as an overclaim when a reader relies on it."
@@ -106,7 +106,7 @@
       "witness": [
         {
           "path": "benchmarks/submissions/uibc-iverify@158a82d.json",
-          "url": "https://raw.githubusercontent.com/zhaoxinghua09-cell/uibc-core/main/benchmarks/submissions/uibc-iverify@158a82d.json",
+          "url": "https://raw.githubusercontent.com/zhaoxinghua09-cell/uibc-core/f1ab9d07fc5651ab8abd31155402620234cc5e92/benchmarks/submissions/uibc-iverify@158a82d.json",
           "sha256": "ae3932fe2128c6cc9c9740c2a5d68e74129ce99d6ed26caf50b39b45da8964d3",
           "bytes": 2963
         }
@@ -121,13 +121,13 @@
       "witness": [
         {
           "path": "anchors/attestations/v0.5.0/BITCOIN-ATTESTATION.json",
-          "url": "https://raw.githubusercontent.com/zhaoxinghua09-cell/uibc-core/main/anchors/attestations/v0.5.0/BITCOIN-ATTESTATION.json",
+          "url": "https://raw.githubusercontent.com/zhaoxinghua09-cell/uibc-core/f1ab9d07fc5651ab8abd31155402620234cc5e92/anchors/attestations/v0.5.0/BITCOIN-ATTESTATION.json",
           "sha256": "63574da5e5d9c49a83bf9a1704612b0e748b9a40ec2db5065f0ed177e487d28f",
           "bytes": 1911
         },
         {
           "path": "anchors/attestations/v0.5.0/CORPUS-DIGESTS.txt.ots",
-          "url": "https://raw.githubusercontent.com/zhaoxinghua09-cell/uibc-core/main/anchors/attestations/v0.5.0/CORPUS-DIGESTS.txt.ots",
+          "url": "https://raw.githubusercontent.com/zhaoxinghua09-cell/uibc-core/f1ab9d07fc5651ab8abd31155402620234cc5e92/anchors/attestations/v0.5.0/CORPUS-DIGESTS.txt.ots",
           "sha256": "f8e216935dcd1baa5f8e647fd53aa2a3b70f1250e8dc8a48187f0e861357e3d6",
           "bytes": 1308
         }
@@ -149,13 +149,13 @@
       "witness": [
         {
           "path": "anchors/attestations/v0.4.1/BITCOIN-ATTESTATION.json",
-          "url": "https://raw.githubusercontent.com/zhaoxinghua09-cell/uibc-core/main/anchors/attestations/v0.4.1/BITCOIN-ATTESTATION.json",
+          "url": "https://raw.githubusercontent.com/zhaoxinghua09-cell/uibc-core/f1ab9d07fc5651ab8abd31155402620234cc5e92/anchors/attestations/v0.4.1/BITCOIN-ATTESTATION.json",
           "sha256": "db7d44f06c42e5a348b0f8b8174c1db1e6eaba33b472c9ec2a74267a94066368",
           "bytes": 1635
         },
         {
           "path": "anchors/attestations/v0.4.1/CORPUS-DIGESTS.txt.ots",
-          "url": "https://raw.githubusercontent.com/zhaoxinghua09-cell/uibc-core/main/anchors/attestations/v0.4.1/CORPUS-DIGESTS.txt.ots",
+          "url": "https://raw.githubusercontent.com/zhaoxinghua09-cell/uibc-core/f1ab9d07fc5651ab8abd31155402620234cc5e92/anchors/attestations/v0.4.1/CORPUS-DIGESTS.txt.ots",
           "sha256": "d107ecd530641fe0dd6dde7f63c16dfd7b13d7abf4cf7635d1ab3dec9bc3fa8e",
           "bytes": 1168
         }
@@ -174,7 +174,7 @@
       "as_of": "2026-11-24",
       "measured": "headline 0, rows 0, independent 0",
       "absent_check": {
-        "url": "https://raw.githubusercontent.com/zhaoxinghua09-cell/uibc-core/main/docs/EXTERNAL-RUNS.json",
+        "url": "https://raw.githubusercontent.com/zhaoxinghua09-cell/uibc-core/f1ab9d07fc5651ab8abd31155402620234cc5e92/docs/EXTERNAL-RUNS.json",
         "path": "headline",
         "equals": 0,
         "note": "if this ledger ever shows a headline above zero, this entry is wrong and the checker refuses it"
@@ -182,7 +182,7 @@
       "witness": [
         {
           "path": "docs/EXTERNAL-RUNS.json",
-          "url": "https://raw.githubusercontent.com/zhaoxinghua09-cell/uibc-core/main/docs/EXTERNAL-RUNS.json",
+          "url": "https://raw.githubusercontent.com/zhaoxinghua09-cell/uibc-core/f1ab9d07fc5651ab8abd31155402620234cc5e92/docs/EXTERNAL-RUNS.json",
           "sha256": "d1ff09fb8b807aff30e843da12c814d286c75ce0d40c5af4ebfd856fd757f3bd",
           "bytes": 830
         }

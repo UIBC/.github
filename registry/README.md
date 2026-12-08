@@ -74,3 +74,13 @@ EVIDENCE INDEX OK - 5 entries, 4 present, 1 absent; 7 witnesses fetched, digests
 
 一条要说清的局限：**"外部独立运行不存在"这类 absence，永远只能靠我们自己维护的账本证明**，账本可能长期不更新。所以它是"机器核过的 0"，不是"没人跑过"的证据。
 
+
+## 见证现在钉在 commit 上，而不是 `main`
+
+2026-12-08 起，`evidence-index.json` 里每一处 `raw.githubusercontent.com/...` 见证都指向一个具体的 40 位 commit，而不是分支名。原因很具体：`registry-check` 从 2026-11-27 起连红十次，失败全部来自同一个文件——`tools/verify-js/verify.mjs` 在 `main` 上改了，索引里的摘要没跟着改。钉分支名等于"被见证的文件每改一次，这道闸门就红一次"，重钉只能人工追。
+
+钉 commit 之后，"文件内容变了"不再是构建失败，而是索引与文件之间的一次显式偏离：要么有人更新索引（记为一次有记录的改动），要么索引继续描述旧的那组字节（那是真话，只是旧）。两种情况下闸门都不会假红。
+
+代价要说清：钉 commit 意味着这一行证明的是"某个 commit 里确实存在这些字节"，不是"今天 `main` 上是这些字节"。要判断后者，另开一条 `as_of` 更新的记录，不要偷偷把 commit 改回分支名。
+
+负控仍然有效：把任一 `sha256` 改动一个字符，`check_evidence_index.py` 立刻 `R2 digest mismatch` 并退出 1（2026-12-08 实测）。
